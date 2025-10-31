@@ -16,7 +16,7 @@ Welcome to the 10-31 wiki!
 
 
 ###### 参照先  [テキスト要素](https://docs.streamlit.io/develop/api-reference/text)
-　　　　　　　　[Streamlitの基本操作: 色々なテキスト（文字列）を表示させる](https://www.hello-statisticians.com/python/data-viz-streamlit-text-01.html)
+###### Streamlitの基本操作: 色々なテキスト（文字列）を表示させる](https://www.hello-statisticians.com/python/data-viz-streamlit-text-01.html)
 
 
 
@@ -61,3 +61,19 @@ Welcome to the 10-31 wiki!
      >時間入力ウィジェットを表示します
 
 ###### 参照先[API reference](https://docs.streamlit.io/develop/api-reference)
+
+
+
+### ステータス表示コンポーネント説明
+
+1. **st.warning**  
+   >警告メッセージを表示します
+
+  2. **st.success**  
+     >成功メッセージを表示します
+
+  3. **st.infot**
+     >情報メッセージを表示します
+
+###### 参照先[API reference](https://docs.streamlit.io/develop/api-reference)
+
